@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>استوديو الألعاب | تحميل الألعاب مجاناً</title>
+    <title>استوديو الألعاب | مطاردة صنعاء</title>
     <link href="https://googleapis.com" rel="stylesheet">
     <style>
         * {
@@ -17,7 +17,6 @@
             color: #ffffff;
             line-height: 1.6;
         }
-        /* شريط العنوان العلوي */
         header {
             background: linear-gradient(135deg, #161b26 0%, #0b0e14 100%);
             padding: 50px 20px;
@@ -34,7 +33,6 @@
             color: #9ca3af;
             font-size: 1.1rem;
         }
-        /* حاوية الألعاب */
         .container {
             max-width: 1100px;
             margin: 40px auto;
@@ -46,13 +44,11 @@
             border-right: 4px solid #3b82f6;
             padding-right: 12px;
         }
-        /* شبكة عرض الألعاب */
         .games-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
             gap: 25px;
         }
-        /* بطاقة اللعبة */
         .game-card {
             background-color: #161b26;
             border-radius: 16px;
@@ -68,7 +64,7 @@
         }
         .game-img {
             width: 100%;
-            height: 200px;
+            height: 220px;
             object-fit: cover;
             background-color: #1f2737;
         }
@@ -96,31 +92,41 @@
             font-size: 0.95rem;
             margin-bottom: 20px;
         }
-        /* زر التحميل */
         .download-btn {
             display: block;
             text-align: center;
             background: linear-gradient(90deg, #2563eb, #1d4ed8);
             color: #ffffff;
             text-decoration: none;
-            padding: 12px 20px;
+            padding: 14px 20px;
             border-radius: 10px;
             font-weight: 700;
             font-size: 1.05rem;
-            transition: opacity 0.2s;
+            cursor: pointer;
+            transition: opacity 0.2s, transform 0.2s;
         }
         .download-btn:hover {
-            opacity: 0.9;
+            opacity: 0.95;
+            transform: scale(1.02);
         }
-        /* بطاقة لعبة قادمة */
         .coming-soon {
-            opacity: 0.6;
+            opacity: 0.7;
+        }
+        .coming-placeholder {
+            width: 100%;
+            height: 220px;
+            background: linear-gradient(135deg, #1f2737, #111827);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            font-weight: 900;
+            color: #60a5fa;
         }
         .coming-btn {
             background: #374151;
-            cursor: not-allowed;
+            pointer-events: none;
         }
-        /* ملاحظة التثبيت */
         .install-note {
             background-color: #161b26;
             border: 1px dashed #3b82f6;
@@ -144,7 +150,7 @@
 <body>
 
     <header>
-        <h1>اسم استوديو الألعاب الخاص بك</h1>
+        <h1>استوديو الألعاب</h1>
         <p>أهلاً بك في موقعي الرسمي لتحميل ألعابي المطورة للأندرويد مجاناً</p>
     </header>
 
@@ -153,30 +159,29 @@
         
         <div class="games-grid">
 
-            <!-- بداية بطاقة اللعبة الأولى -->
+            <!-- بطاقة لعبة مطاردة صنعاء -->
             <div class="game-card">
-                <img src="game1.png" alt="صورة اللعبة" class="game-img">
+                <img src="game1.png" alt="مطاردة صنعاء" class="game-img">
                 <div class="game-info">
                     <div>
                         <h3 class="game-title">مطاردة صنعاء</h3>
-                        <div class="game-meta">الإصدار 1.0 • أندرويد (APK)</div>
-                        <p class="game-descيقوم شاب يمني بالركض في مدينة صنعاء ويلحقه شرطي.</p>
+                        <div class="game-meta">الإصدار 1.0 • أندرويد (APK) • 115 MB</div>
+                        <p class="game-desc">انطلق في مغامرة حماسية وممتعة في شوارع صنعاء القديمة وتجاوز العقبات بأقصى سرعة!</p>
                     </div>
-                    <a href="https://github.com/MMMOOO1234567/games/releases/download/v1.0/game1.apk" download class="download-btn">تحميل اللعبة الآن ⬇️</a>
+                    <a href="https://github.com" class="download-btn">تحميل اللعبة الآن ⬇️</a>
                 </div>
             </div>
-            <!-- نهاية بطاقة اللعبة الأولى -->
 
-            <!-- بطاقة جاهزة للعبتك القادمة مستقبلاً -->
+            <!-- بطاقة اللعبة القادمة -->
             <div class="game-card coming-soon">
-                <img src="https://placeholder.comً" alt="لعبة قادمة" class="game-img">
+                <div class="coming-placeholder">قريباً... 🚀</div>
                 <div class="game-info">
                     <div>
-                        <h3 class="game-title">مطاردة صنعاء</h3>
+                        <h3 class="game-title">مشروع اللعبة القادمة</h3>
                         <div class="game-meta">قيد التطوير حالياً</div>
                         <p class="game-desc">نعمل حالياً على تطوير لعبة جديدة وممتعة، ترقبوا الإطلاق قريباً هنا!</p>
                     </div>
-                    <a href="#" class="download-btn coming-btn">قريباً...</a>
+                    <span class="download-btn coming-btn">قريباً...</span>
                 </div>
             </div>
 
@@ -188,7 +193,7 @@
     </div>
 
     <footer>
-        جميع الحقوق محفوظة © 2026 - استوديو العاب محمد
+        جميع الحقوق محفوظة © 2026 - استوديو الألعاب
     </footer>
 
 </body>
